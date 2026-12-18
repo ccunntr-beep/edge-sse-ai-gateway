@@ -1,0 +1,26 @@
+{
+  "name": "edge-sse-ai-gateway",
+  "version": "1.0.0",
+  "description": "Lightweight production-grade Edge AI API Gateway built on Cloudflare Workers, Hono, and TypeScript with SSE streaming, sliding token-bucket rate limiting, HMAC-SHA256 webhook verification, and provider circuit-breaker failover.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250401.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0",
+    "wrangler": "^4.6.0"
+  }
+}
